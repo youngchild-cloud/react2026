@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/react2026/static/css/main.cdc5273e.css",
+    "main.js": "/react2026/static/js/main.522cdaf0.js",
+    "static/media/banner2.png": "/react2026/static/media/banner2.e383524b504825923a87.png",
+    "index.html": "/react2026/index.html",
+    "main.cdc5273e.css.map": "/react2026/static/css/main.cdc5273e.css.map",
+    "main.522cdaf0.js.map": "/react2026/static/js/main.522cdaf0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cdc5273e.css",
+    "static/js/main.522cdaf0.js"
+  ]
+}
